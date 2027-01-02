@@ -1,6 +1,7 @@
 using Moq;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
+using System;
 using Xunit;
 
 namespace TensionDev.ULID.Serialization.JsonNet.Tests
